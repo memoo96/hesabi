@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="Keywords" content="Hesabi - more description" />
+    <meta name="description" content="Hesabi - more description" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Hesabi</title>
+    <link rel="icon" type="image/png" href="images/logo.png" />
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="css/font-awesome.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/swiper.css" />
+    <link rel="stylesheet" type="text/css" href="css/slick.css" />
+    <link rel="stylesheet" type="text/css" href="css/slick-theme.css" />
+    <link href="https://fonts.googleapis.com/css?family=Poppins&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Cairo&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body>
+    <!-- Start Header -->
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="" draggable="false">
+        </div>
+        <a href="index_Ar.html"><button class="LanguageBtn formobile">عربي</button></a>
+        <img class="icon" src="images/menu.svg" alt="">
+        <nav>
+            <img class="icon_close" src="images/cancel.svg" alt="">
+            <ul class="NavbarUL">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a class="dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Products
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                        <li class="dropdown-submenu">
+                            <a class="dropdown-item dropdown-toggle" href="#">Link 1</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Name 1</a></li>
+                                <li><a class="dropdown-item" href="#">Name 2</a></li>
+                            </ul>
+                        </li>
+                        <li><a class="dropdown-item" href="#">Link 2</a></li>
+                        <li><a class="dropdown-item" href="#">Link 3</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a class="dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Services
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                        <li><a class="dropdown-item" href="#">Link 1</a></li>
+                        <li><a class="dropdown-item" href="#">Link 2</a></li>
+                        <li><a class="dropdown-item" href="#">Link 3</a></li>
+                    </ul>
+                </li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li class="formobile"><a href="add_product.html"><i class="fa fa-plus" aria-hidden="true"></i>Add Ad</a></li>
+                <li class="formobile"><a href="edit_profile.html"><i class="fa fa-user" aria-hidden="true"></i>My Account</a></li>
+                <li class="dropdown formobile">
+                    <a class="dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <img src="images/flag_icon.png"  alt=""> Kuwait
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                        <li><a class="dropdown-item" href="#"><img src="images/Flag_of_Egypt.png" alt="">Egypt</a></li>
+                        <li><a class="dropdown-item" href="#"><img src="images/flag_qatar_icon.png" alt="">Qatar</a></li>
+                        <li><a class="dropdown-item" href="#"><img src="images/flag-oman.png" alt="">Oman</a></li>
+                    </ul>
+                </li>
+                <!-- <li class="formobile"><a class="Arabic" href="#"><i class="fa fa-globe" aria-hidden="true"></i>العربية</a></li> -->
+            </ul>
+        </nav>
+        <div class="icons">
+            <ul>
+                <li><a href="add_product.html" data-toggle="tooltip" title="Add Ad" data-placement="bottom"><i class="fa fa-plus" aria-hidden="true"></i></a></li>
+                <!-- <li>
+                    <div class="select">
+                        <select required>
+                            <option value="KWD">KWD</option>
+                            <option value="EGY">EGY</option>
+                            <option value="EX">EX</option>
+                        </select>
+                        <div class="select__arrow"></div>
+                    </div>
+                </li> -->
+                <li><a href="edit_profile.html" data-toggle="tooltip" title="My Account" data-placement="bottom"><i class="fa fa-user" aria-hidden="true"></i></a></li>
+                <li class="dropdown">
+                    <a class="dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <img src="images/flag_icon.png"  alt=""> Kuwait
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                        <li><a class="dropdown-item" href="#"><img src="images/Flag_of_Egypt.png" alt="">Egypt</a></li>
+                        <li><a class="dropdown-item" href="#"><img src="images/flag_qatar_icon.png" alt="">Qatar</a></li>
+                        <li><a class="dropdown-item" href="#"><img src="images/flag-oman.png" alt="">Oman</a></li>
+                    </ul>
+                </li>
+                <li><a href="index_Ar.html" data-toggle="tooltip" title="العربية" data-placement="bottom"><i class="fa fa-globe" aria-hidden="true"></i></a></li>
+            </ul>
+        </div>
+    </header>
+    <!-- End Header -->
+    
+
+
+<!-- Start Ads -->
+<section id="Ads">
+    <div class="container">
+            <div class="section_header text-center">
+                <h2 class="section-title">My Account</h2>
+                <div class="header_line">
+                    <img src="images/HeaderLine.png" alt="">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="leftBar">
+                        <div class="Links">
+                            <ul>
+                            <li>
+                                <a href="edit_profile.html">
+                                    <span>Edit Profile</span>
+                                    <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="payment_History.html">
+                                    <span>Payment History</span>
+                                    <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="favourites.html">
+                                    <span>Favourite</span>
+                                    <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="active">
+                                    <span>My Ads</span>
+                                    <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="chat.html">
+                                    <span>Chat</span>
+                                    <i class="fa fa-angle-right" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="index.html" class="logout">
+                                    <span>Logout</span>
+                                </a>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <div class="ads">
+                            <img src="images/shipping.png" alt="">
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-9">
+                    <div class="row">
+                        <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                            <div class="Product AdsProduct">
+                                <div class="product_img">
+                                    <img src="images/products1.png" alt="" draggable="false">
+                                    <i class="fa fa-bars" data-toggle="modal" data-target="#AdsModel" aria-hidden="true"></i>
+                                </div>
+                                <a href="#">
+                                    <div class="Product_contnent">
+                                        <div class="title">
+                                            <h5>Samsung.. Galaxy A50</h5>
+                                        </div>
+                                        <div class="price">
+                                            <span>60.500 KD</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+        
+                        <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                            <div class="Product AdsProduct">
+                                <div class="product_img">
+                                    <img src="images/products2.png" alt="" draggable="false">
+                                    <i class="fa fa-bars" data-toggle="modal" data-target="#AdsModel" aria-hidden="true"></i>
+                                </div>
+                                <a href="#">
+                                    <div class="Product_contnent">
+                                        <div class="title">
+                                            <h5>Watch</h5>
+                                        </div>
+                                        <div class="price">
+                                            <span>60.500 KD</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+        
+                        <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                            <div class="Product AdsProduct">
+                                <div class="product_img">
+                                    <img src="images/products3.png" alt="" draggable="false">
+                                    <i class="fa fa-bars" data-toggle="modal" data-target="#AdsModel" aria-hidden="true"></i>
+                                </div>
+                                <a href="#">
+                                    <div class="Product_contnent">
+                                        <div class="title">
+                                            <h5>addidas,Shoes</h5>
+                                        </div>
+                                        <div class="price">
+                                            <span>60.500 KD</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+        
+                        <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                            <div class="Product AdsProduct">
+                                <div class="product_img">
+                                    <img src="images/products4.png" alt="" draggable="false">
+                                    <i class="fa fa-bars" data-toggle="modal" data-target="#AdsModel" aria-hidden="true"></i>
+                                </div>
+                                <a href="#">
+                                    <div class="Product_contnent">
+                                        <div class="title">
+                                            <h5>Chair,Furniture</h5>
+                                        </div>
+                                        <div class="price">
+                                            <span>60.500 KD</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+        
+                        <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                            <div class="Product AdsProduct">
+                                <div class="product_img">
+                                    <img src="images/products5.png" alt="" draggable="false">
+                                    <i class="fa fa-bars" data-toggle="modal" data-target="#AdsModel" aria-hidden="true"></i>
+                                </div>
+                                <a href="#">
+                                    <div class="Product_contnent">
+                                        <div class="title">
+                                            <h5>Fan</h5>
+                                        </div>
+                                        <div class="price">
+                                            <span>60.500 KD</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+        
+                        <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                            <div class="Product AdsProduct">
+                                <div class="product_img">
+                                    <img src="images/products6.png" alt="" draggable="false">
+                                    <i class="fa fa-bars" data-toggle="modal" data-target="#AdsModel" aria-hidden="true"></i>
+                                </div>
+                                <a href="#">
+                                    <div class="Product_contnent">
+                                        <div class="title">
+                                            <h5>Yellow Safety.. Shoes</h5>
+                                        </div>
+                                        <div class="price">
+                                            <span>60.500 KD</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+        
+                        <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                            <div class="Product AdsProduct">
+                                <div class="product_img">
+                                    <img src="images/products7.png" alt="" draggable="false">
+                                    <i class="fa fa-bars" data-toggle="modal" data-target="#AdsModel" aria-hidden="true"></i>
+                                </div>
+                                <a href="#">
+                                    <div class="Product_contnent">
+                                        <div class="title">
+                                            <h5>Toyota 2019</h5>
+                                        </div>
+                                        <div class="price">
+                                            <span>60.500 KD</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+        
+                        <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                            <div class="Product AdsProduct">
+                                <div class="product_img">
+                                    <img src="images/products8.png" alt="" draggable="false">
+                                    <i class="fa fa-bars" data-toggle="modal" data-target="#AdsModel" aria-hidden="true"></i>
+                                </div>
+                                <a href="#">
+                                    <div class="Product_contnent">
+                                        <div class="title">
+                                            <h5>BMW Car 2019</h5>
+                                        </div>
+                                        <div class="price">
+                                            <span>60.500 KD</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                            <div class="Product AdsProduct">
+                                <div class="product_img">
+                                    <img src="images/products8.png" alt="" draggable="false">
+                                    <i class="fa fa-bars" data-toggle="modal" data-target="#AdsModel" aria-hidden="true"></i>
+                                </div>
+                                <a href="#">
+                                    <div class="Product_contnent">
+                                        <div class="title">
+                                            <h5>BMW Car 2019</h5>
+                                        </div>
+                                        <div class="price">
+                                            <span>60.500 KD</span>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+        
+                    </div>
+                    <div class="buttons">
+                        <button class="btn MoreBtn">More</button>
+                    </div>
+                </div>
+            </div>
+    </div>
+</section>        
+
+<!-- Start Footer -->
+<footer class="footer">
+        <div class="container">
+
+            <div class="row">
+                <div class="col-sm-12">
+                    <div class="social">
+                        <ul>
+                            <li><a href="#"><i class="fa fa-youtube-play" aria-hidden="true"></i></a></li>
+                            <li><a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                            <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                            <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                        </ul>
+                    </div>
+                </div>    
+            </div>
+
+            <div class="row">
+
+                <div class="footer_Section  col-md-3 col-sm-6 col-12">
+                    <h1 class="title-widget"></h1>
+                    <ul class="list-unstyled footer_list ">
+                        <li id="Download">
+                            <a href="#"><img src="images/app-store.png" alt=""></a>
+                        </li>
+                        <li id="Download">
+                            <a href="#"><img src="images/google-play.png" alt=""></a>
+                        </li>
+                    </ul>
+                </div>
+
+
+                <div class="col-md-3 col-sm-6 col-12">
+                    <ul class="list-unstyled footer_list">
+                        <li class="widget-container widget_nav_menu">
+                            <h1 class="title-widget">About Us</h1>
+                            <ul>
+                                <li>
+                                    <p>Lorem ipsum dolor sit amet 
+                                            adipisicing elit, sed dos eiusmod 
+                                            tempor incididunt ut labore et dol</p>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+
+
+                <div class="col-md-3 col-sm-6 col-12">
+                    <ul class="list-unstyled footer_list">
+                        <li class="widget-container widget_nav_menu">
+                            <h1 class="title-widget">Service</h1>
+                            <ul>
+                                <li><a href="#" target="_blank">Add Followers</a></li>
+                                <li><a href="#" target="_blank">Account Recover</a></li>
+                                <li><a href="#" target="_blank">Add Followers</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+
+
+                <div class="col-md-3 col-sm-6 col-12">
+                    <ul class="list-unstyled footer_list">
+                        <li class="widget-container widget_nav_menu">
+                            <h1 class="title-widget">Contact Us</h1>
+                            <ul>
+                                <li><a href="mailto:support@gmail.com"><i class="fa fa-envelope footer_Envelope" aria-hidden="true"></i>
+                                        support@gmail.com</a></li>
+                                <li>
+                                    <a target="_blank" href="https://www.google.com/maps/search/Kuwait,+Kuwait+City,+Safat+13094,PBox+23310/@29.3715643,47.9714572,17z/data=!3m1!4b1">
+                                        <i class="fa fa-map-marker footer_Marker" aria-hidden="true"></i> 
+                                        <div class="location">
+                                            Kuwait, Kuwait City, Safat 13094,PBox 23310
+                                        </div>
+                                    </a>
+                                </li>
+                                <li><a href="tel:+496170961709"><i class="fa fa-phone footer_Phone" aria-hidden="true"></i>
+                                        +11111111111</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+
+            </div>
+
+
+
+
+
+        </div>
+    </footer>
+
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-12 col-sm-6 col-lg-6">
+                    <div class="language">
+                        <p>Copyright © Hesabi, 2019</p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-6">
+                    <div class="copyright">
+                        <p>Developed by <a href="#" target="_blank"><img src="images/HardTask_logo.png" alt=""></a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Footer -->
+
+  <!-- Start Scroll To Top  -->
+  <div class="scroll_top">
+    <i class="fa fa-chevron-up"></i>
+  </div>
+  <!-- End Scroll To Top -->
+
+
+    <div class="modal fade" id="AdsModel" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="popup_setting">
+                    <ul>
+                        <li><a href="#"><i class="fa fa-pencil" aria-hidden="true"></i> Edit</a></li>
+                        <li><a href="#"><i class="fa fa-eye-slash" aria-hidden="true"></i> Deactivate</a></li>
+                        <li><a href="#"><i class="fa fa-paper-plane" aria-hidden="true"></i> Republish</a></li>
+                        <li><a href="#" class="Delete"><i class="fa fa-times Delete" aria-hidden="true"></i> Delete</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+   <script src="js/jquery-3.3.1.min.js"></script>
+   <script src="js/popper.min.js"></script>
+   <script src="js/bootstrap.min.js"></script>
+   <script src="js/swiper.js"></script>
+   <script src="js/slick.min.js"></script>
+   <script src="js/script.js"></script>
+   <script>
+    /* Load more content */   
+    $(function () {
+        $(".AdsProduct").slice(0, 6).show();
+        $(".MoreBtn").on('click', function (e) {
+            e.preventDefault();
+            $(".AdsProduct:hidden").slice(0, 3).slideDown();
+            if ($(".AdsProduct:hidden").length == 0) {
+                $(".MoreBtn").fadeOut('fast');
+            }
+        });
+    });
+   </script>
+</body>
+</html>
